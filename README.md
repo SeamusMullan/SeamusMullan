@@ -18,11 +18,9 @@ I absolutely love audio software. I have a strong passion for creativity and the
   - Currently losing my mind with CMake xd
 
 **Primary Areas of Interest:**
-  - Audio Software and Music Production
-  - Real Time Inference / AI Processing of Audio
-  - Signal Processing / DSP
-  - Automation & Continuous Integration
-  - Machine Learning and Inference based workflows/automation tools
+  - Audio Software and Music Production / DSP
+  - Real Time AI Inference / AI Audio Processing
+  - Agentic Workflows / Agent Harness development
   - Visual Art, Music and Creative Programming
   
 ## Connect with Me
