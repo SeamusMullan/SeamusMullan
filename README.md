@@ -20,7 +20,7 @@ I absolutely love audio software. I have a strong passion for creativity and the
 **Primary Areas of Interest:**
   - Audio Software and Music Production
   - Real Time Inference / AI Processing of Audio
-  - Signal Processing / DSP / Quant Finance
+  - Signal Processing / DSP
   - Automation & Continuous Integration
   - Machine Learning and Inference based workflows/automation tools
   - Visual Art, Music and Creative Programming
